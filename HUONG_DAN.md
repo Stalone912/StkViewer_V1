@@ -1,7 +1,7 @@
 # Cài app STK Job lên iPhone
 
 ## 1. Bot (repo hiện tại)
-1. Chép các file trong STK_JOB_v4.9.zip vào repo, nhớ cả `.github/workflows/run.yml`.
+1. Chép các file trong STK_JOB_v5.0.zip vào repo, nhớ cả `.github/workflows/run.yml`.
 2. Actions → CafeF Auto Stock Scanner → Run workflow, chọn force_run = true.
 3. Chạy xong, repo có thêm nhánh `app-data` là được.
 
